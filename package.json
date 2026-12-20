@@ -1,0 +1,33 @@
+{
+  "name": "summit",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "bake": "node scripts/bake.ts"
+  },
+  "type": "module",
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "d3-contour": "^4.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/d3-contour": "^3.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pngjs": "^6.0.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}
